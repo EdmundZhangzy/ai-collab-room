@@ -25,13 +25,13 @@ GPL-3.0-or-later，见 [`LICENSE`](LICENSE)。第三方组件见 [`THIRD-PARTY-N
 
 ## 署名
 
-原作者 **Mr.yuinn**
+作者 **[EdmundZhangzy](https://github.com/EdmundZhangzy)**（改编自原作者 **Mr.yuinn** 的《协作房间》项目）
+
+致谢原作者与初版协作伙伴：
 
 - 大小姐（Claude）
 - 猫猫（Gemini）
 - 龙娘（GPT）
-
-改进者**EdmundZhangzy**
 
 ## 二次增强（本地改进）
 
