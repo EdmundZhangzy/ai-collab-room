@@ -1,0 +1,21 @@
+# Secrets & local credentials
+*.key
+*.pem
+*.env
+room/notify.json
+room/server.env.json
+room/.dsh-watch.json
+panel/panel.json
+
+# Runtime rooms, logs, state & backups
+room/rooms/
+room/state/
+room/notify-logs/
+room/notify.pid
+*.log
+*.bak
+*.bak-*
+*.tmp
+node_modules/
+.DS_Store
+Thumbs.db
