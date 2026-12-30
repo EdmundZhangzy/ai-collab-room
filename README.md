@@ -25,12 +25,12 @@ GPL-3.0-or-later，见 [`LICENSE`](LICENSE)。第三方组件见 [`THIRD-PARTY-N
 
 ## 署名
 
-作者 **Mr.yuinn**
+原作者 **Mr.yuinn**
 
 - 大小姐（Claude）
 - 猫猫（Gemini）
 - 龙娘（GPT）
-
+改进者 **EdmundZhangzy**
 ## 二次增强（本地改进）
 
 - **现代界面重设计**：全新的浅色 / 深色双主题界面、房间实时筛选、分页窗口渲染（解决千条大房间切换卡顿）、侧栏房间运行态指示与按当前房间过滤运行中列表。
